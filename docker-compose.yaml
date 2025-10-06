@@ -1,0 +1,7 @@
+services:
+  worker:
+    build: .
+    container_name: sqlite_python
+    volumes:
+      - *.csv:/data:rw
+  db:
