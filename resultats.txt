@@ -1,0 +1,19 @@
+Chiffre d'Affaires total = 5268.78€
+
+Nombre de ventes réalisées pour chaque produit :
+ID Produit Total ventes
+    REF001           24
+    REF002           27
+    REF003           15
+    REF004           21
+    REF005           35
+
+Nombre de ventes réalisées par ville :
+     Ville Total ventes
+     Paris           20
+ Marseille           27
+      Lyon           21
+  Bordeaux           19
+     Lille            7
+    Nantes           17
+Strasbourg           11

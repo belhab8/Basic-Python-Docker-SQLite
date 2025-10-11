@@ -4,4 +4,4 @@ WORKDIR /app
 COPY . .
 RUN pip install -r requirements.txt
 
-ENTRYPOINT [ "python","create_db.py" ]
+ENTRYPOINT [ "python","worker.py" ]
